@@ -1,0 +1,22 @@
+[
+  {
+    "vehicle_id": "47085",
+    "year": 2024,
+    "make": "Toyota",
+    "model": "Camry",
+    "configuration": "Auto (S8), 6 cyl, 3.5 L",
+    "vehicle_class": "Midsize Cars",
+    "drive": "Front-Wheel Drive",
+    "transmission": "Automatic (S8)",
+    "fuel_type": "Regular Gasoline",
+    "city_mpg": 22,
+    "highway_mpg": 33,
+    "combined_mpg": 26,
+    "annual_fuel_cost": 2200,
+    "co2_grams_per_mile": 338,
+    "greenhouse_gas_score": 5,
+    "fuel_economy_score": 5,
+    "vehicle_url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=47085",
+    "source": "fuel_economy_gov"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "actor": "benthepythondev/fuel-economy-vehicle-scraper",
+  "actor_id": "foAZYkRrfjxohC0I7",
+  "name": "fuel-economy-vehicle-scraper",
+  "title": "Fuel Economy Vehicle Scraper - MPG and Emissions",
+  "description": "Look up vehicle configurations and export city, highway and combined MPG, fuel type, annual fuel cost, CO2, green scores and specification links.",
+  "categories": [
+    "BUSINESS",
+    "OTHER",
+    "AUTOMATION"
+  ],
+  "store_url": "https://apify.com/benthepythondev/fuel-economy-vehicle-scraper",
+  "markdown_url": "https://apify.com/benthepythondev/fuel-economy-vehicle-scraper.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/fuel-economy-vehicle-scraper",
+  "pricing_events": [
+    {
+      "event": "apify-actor-start",
+      "price_usd": 5e-05,
+      "title": "Actor Start"
+    },
+    {
+      "event": "apify-default-dataset-item",
+      "price_usd": 0.002,
+      "title": "result"
+    }
+  ],
+  "stats": {
+    "total_runs": 137,
+    "total_users": 2
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~fuel-economy-vehicle-scraper"
+}
